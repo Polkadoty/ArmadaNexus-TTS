@@ -8328,7 +8328,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_SALVO, DEF_BRACE },
         shields = { 3, 3, 3, 2 }, -- Front, left, right, rear
         cost = 62,
-        aliases = { "Assault Frigate Mark I Type V [ContentPlaytest]", "Assault Frigate Mark I A [ContentPlaytest]", "Assault Frig. Mk.I A [ContentPlaytest]" },
+        aliases = { "Assault Frigate Mark I Type V [ContentPlaytest]", "Assault Frigate Mark I A [ContentPlaytest]", "Assault Frig. Mk.I A [ContentPlaytest]", "Assault Frigate Mark I Type V [Beta]", "Assault Frigate Mark I A [Beta]", "Assault Frig. Mk.I A [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, REBEL_L_SHIP, {
@@ -8341,7 +8341,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_SALVO, DEF_BRACE },
         shields = { 3, 3, 3, 2 }, -- Front, left, right, rear
         cost = 66,
-        aliases = { "Assault Frigate Mark I Type VI [ContentPlaytest]", "Assault Frigate Mark I B [ContentPlaytest]", "Assault Frig. Mk.I B [ContentPlaytest]" },
+        aliases = { "Assault Frigate Mark I Type VI [ContentPlaytest]", "Assault Frigate Mark I B [ContentPlaytest]", "Assault Frig. Mk.I B [ContentPlaytest]", "Assault Frigate Mark I Type VI [Beta]", "Assault Frigate Mark I B [Beta]", "Assault Frig. Mk.I B [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, EMPIRE_L_SHIP, {
@@ -8354,7 +8354,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_BRACE, DEF_BRACE },
         shields = { 3, 2, 2, 1 }, -- Front, left, right, rear
         cost = 64,
-        aliases = { "Dreadnaught-class Support Refit [ContentPlaytest]", "Support Refit [ContentPlaytest]", "Dreadnaught Support Refit [ContentPlaytest]", "Dreadnaught-class Imperial Refit [ContentPlaytest]", "Dreadnaught Imperial Refit [ContentPlaytest]" },
+        aliases = { "Dreadnaught-class Support Refit [ContentPlaytest]", "Support Refit [ContentPlaytest]", "Dreadnaught Support Refit [ContentPlaytest]", "Dreadnaught-class Imperial Refit [ContentPlaytest]", "Dreadnaught Imperial Refit [ContentPlaytest]", "Dreadnaught-class Support Refit [Beta]", "Support Refit [Beta]", "Dreadnaught Support Refit [Beta]", "Dreadnaught-class Imperial Refit [Beta]", "Dreadnaught Imperial Refit [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, EMPIRE_L_SHIP, {
@@ -8367,7 +8367,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_BRACE, DEF_BRACE },
         shields = { 3, 2, 2, 1 }, -- Front, left, right, rear
         cost = 64,
-        aliases = { "Dreadnaught-class Battle Refit [ContentPlaytest]", "Battle Refit [ContentPlaytest]", "Dreadnaught Battle Refit [ContentPlaytest]", "Dreadnaught-class Katana Refit [ContentPlaytest]", "Dreadnaught Katana Refit [ContentPlaytest]" },
+        aliases = { "Dreadnaught-class Battle Refit [ContentPlaytest]", "Battle Refit [ContentPlaytest]", "Dreadnaught Battle Refit [ContentPlaytest]", "Dreadnaught-class Katana Refit [ContentPlaytest]", "Dreadnaught Katana Refit [ContentPlaytest]", "Dreadnaught-class Battle Refit [Beta]", "Battle Refit [Beta]", "Dreadnaught Battle Refit [Beta]", "Dreadnaught-class Katana Refit [Beta]", "Dreadnaught Katana Refit [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, REPUBLIC_L_SHIP, {
@@ -8380,7 +8380,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_BRACE, DEF_BRACE },
         shields = { 3, 2, 2, 1 },
         cost = 62,
-        aliases = { "Dreadnaught-class Heavy Cruiser [ContentPlaytest]", "Heavy Cruiser [ContentPlaytest]", "Dreadnaught Heavy Cruiser [ContentPlaytest]" },
+        aliases = { "Dreadnaught-class Heavy Cruiser [ContentPlaytest]", "Heavy Cruiser [ContentPlaytest]", "Dreadnaught Heavy Cruiser [ContentPlaytest]", "Dreadnaught-class Heavy Cruiser [Beta]", "Heavy Cruiser [Beta]", "Dreadnaught Heavy Cruiser [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, REPUBLIC_L_SHIP, {
@@ -8393,7 +8393,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_REDIRECT, DEF_BRACE, DEF_BRACE },
         shields = { 3, 2, 2, 1 },
         cost = 63,
-        aliases = { "Dreadnaught-class Judicial Cruiser [ContentPlaytest]", "Judicial Cruiser [ContentPlaytest]", "Dreadnaught Judicial Cruiser [ContentPlaytest]", "Dreadnaught-class Katana Cruiser [ContentPlaytest]", "Dreadnaught Katana Cruiser [ContentPlaytest]" },
+        aliases = { "Dreadnaught-class Judicial Cruiser [ContentPlaytest]", "Judicial Cruiser [ContentPlaytest]", "Dreadnaught Judicial Cruiser [ContentPlaytest]", "Dreadnaught-class Katana Cruiser [ContentPlaytest]", "Dreadnaught Katana Cruiser [ContentPlaytest]", "Dreadnaught-class Judicial Cruiser [Beta]", "Judicial Cruiser [Beta]", "Dreadnaught Judicial Cruiser [Beta]", "Dreadnaught-class Katana Cruiser [Beta]", "Dreadnaught Katana Cruiser [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, SEPARATIST_L_SHIP, {
@@ -8406,7 +8406,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_EVADE, DEF_BRACE, DEF_REDIRECT },
         shields = { 3, 2, 2, 1 },
         cost = 68,
-        aliases = { "Pammant-class Dreadnaught Cruiser [ContentPlaytest]", "pammant [ContentPlaytest]" },
+        aliases = { "Pammant-class Dreadnaught Cruiser [ContentPlaytest]", "pammant [ContentPlaytest]", "Pammant-class Dreadnaught Cruiser [Beta]", "pammant [Beta]" },
         command = 3
     })
     Ship:new(MediumShip, SEPARATIST_L_SHIP, {
@@ -8419,7 +8419,7 @@ Ship:new(SmallShip,SEPARATIST_L_SHIP, {
         defense_tokens = { DEF_EVADE, DEF_BRACE, DEF_REDIRECT },
         shields = { 3, 2, 2, 1 },
         cost = 66,
-        aliases = { "Minntooine-class Dreadnaught Carrier [ContentPlaytest]", "minntooine [ContentPlaytest]" },
+        aliases = { "Minntooine-class Dreadnaught Carrier [ContentPlaytest]", "minntooine [ContentPlaytest]", "Minntooine-class Dreadnaught Carrier [Beta]", "minntooine [Beta]" },
         command = 3
     })
 
@@ -8431,53 +8431,53 @@ Veteran = {
 EmpireRepublic_L = { factions = { "!Empire", "!Republic" } }
 
 -- Commander
-Card:new(Commander, Rebel_L, {name="Admiral Nantz [ContentPlaytest]", front="https://images.swarmada.wiki/images/admiral-nantz-commander-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=36&v=d8b61e30b191", cost=36, aliases = { "Admiral Nantz [ContentPlaytest]", "Nantz [ContentPlaytest]", "Nantz Admiral [ContentPlaytest]" }})
-Card:new(Commander, Empire_L, {name="Captain Pellaeon [ContentPlaytest]", front="https://images.swarmada.wiki/images/captain-pellaeon-commander-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=23&v=f216ca94201e", cost=23, aliases = { "Captain Pellaeon [ContentPlaytest]", "Pellaeon [ContentPlaytest]" }})
+Card:new(Commander, Rebel_L, {name="Admiral Nantz [ContentPlaytest]", front="https://images.swarmada.wiki/images/admiral-nantz-commander-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=36&v=d8b61e30b191", cost=36, aliases = { "Admiral Nantz [ContentPlaytest]", "Nantz [ContentPlaytest]", "Nantz Admiral [ContentPlaytest]", "Admiral Nantz [Beta]", "Nantz [Beta]", "Nantz Admiral [Beta]" }})
+Card:new(Commander, Empire_L, {name="Captain Pellaeon [ContentPlaytest]", front="https://images.swarmada.wiki/images/captain-pellaeon-commander-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=23&v=f216ca94201e", cost=23, aliases = { "Captain Pellaeon [ContentPlaytest]", "Pellaeon [ContentPlaytest]", "Captain Pellaeon [Beta]", "Pellaeon [Beta]" }})
 
 -- Defensive Retrofit
-Card:new(DefensiveRetrofit, Rebel_L, {name="Evasive Stabilizers [ContentPlaytest]", front="https://images.swarmada.wiki/images/evasive-stabilizers-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=2&v=807ac2dab460", cost=2, aliases = { "Evasive Stabilizers [ContentPlaytest]" }})
+Card:new(DefensiveRetrofit, Rebel_L, {name="Evasive Stabilizers [ContentPlaytest]", front="https://images.swarmada.wiki/images/evasive-stabilizers-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=2&v=807ac2dab460", cost=2, aliases = { "Evasive Stabilizers [ContentPlaytest]", "Evasive Stabilizers [Beta]" }})
 
 -- Fleet Support
-Card:new(FleetSupport, {name="Combat Information Center [ContentPlaytest]", front="https://images.swarmada.wiki/images/combat-information-center-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=8&v=16aa5d9a9f1f", cost=8, aliases = { "Combat Information Center [ContentPlaytest]" }})
+Card:new(FleetSupport, {name="Combat Information Center [ContentPlaytest]", front="https://images.swarmada.wiki/images/combat-information-center-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=8&v=16aa5d9a9f1f", cost=8, aliases = { "Combat Information Center [ContentPlaytest]", "Combat Information Center [Beta]" }})
 
 -- Ion Cannons
-Card:new(IonCannons, {name="Overcharged Ion Emitters [ContentPlaytest]", front="https://images.swarmada.wiki/images/overcharged-ion-emitters-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=8&v=a1f3188e9337", cost=8, aliases = { "Overcharged Ion Emitters [ContentPlaytest]" }})
+Card:new(IonCannons, {name="Overcharged Ion Emitters [ContentPlaytest]", front="https://images.swarmada.wiki/images/overcharged-ion-emitters-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=8&v=a1f3188e9337", cost=8, aliases = { "Overcharged Ion Emitters [ContentPlaytest]", "Overcharged Ion Emitters [Beta]" }})
 
 -- Offensive Retrofit
-Card:new(OffensiveRetrofit, Empire_L, {name="Fighter Ops Center [ContentPlaytest]", front="https://images.swarmada.wiki/images/fighter-ops-center-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=afa6544a3cc0", cost=5, aliases = { "Fighter Ops Center [ContentPlaytest]" }})
-Card:new(OffensiveRetrofit, Rebel_L, {name="Maneuverability Fins [ContentPlaytest]", front="https://images.swarmada.wiki/images/maneuverability-fins-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=c0e4193a7291", cost=4, aliases = { "Maneuverability Fins [ContentPlaytest]" }})
+Card:new(OffensiveRetrofit, Empire_L, {name="Fighter Ops Center [ContentPlaytest]", front="https://images.swarmada.wiki/images/fighter-ops-center-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=afa6544a3cc0", cost=5, aliases = { "Fighter Ops Center [ContentPlaytest]", "Fighter Ops Center [Beta]" }})
+Card:new(OffensiveRetrofit, Rebel_L, {name="Maneuverability Fins [ContentPlaytest]", front="https://images.swarmada.wiki/images/maneuverability-fins-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=c0e4193a7291", cost=4, aliases = { "Maneuverability Fins [ContentPlaytest]", "Maneuverability Fins [Beta]" }})
 
 -- Title
-Card:new(Title, Empire_L, {name="Abrogator [ContentPlaytest]", front="https://images.swarmada.wiki/images/abrogator-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=7&v=6fe613d79d5a", cost=7, aliases = { "Abrogator [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Assailer [ContentPlaytest]", front="https://images.swarmada.wiki/images/assailer-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=dd310cbff09a", cost=5, aliases = { "Assailer [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Cerastes [ContentPlaytest]", front="https://images.swarmada.wiki/images/cerastes-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=63380de26d2e", cost=4, aliases = { "Cerastes [ContentPlaytest]" }})
-Card:new(Title, Republic_L, {name="Claymore of Bonadan [ContentPlaytest]", front="https://images.swarmada.wiki/images/claymore-of-bonadan-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=31c0d4a59b03", cost=5, aliases = { "Claymore of Bonadan [ContentPlaytest]", "Claymore [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Fleet Group Two [ContentPlaytest]", front="https://images.swarmada.wiki/images/fleet-group-two-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=c25d9ea45ce6", cost=3, aliases = { "Fleet Group Two [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Hoplite [ContentPlaytest]", front="https://images.swarmada.wiki/images/hoplite-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=7e1a5ea29075", cost=4, aliases = { "Hoplite [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Ironclad [ContentPlaytest]", front="https://images.swarmada.wiki/images/ironclad-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=3829881a2912", cost=4, aliases = { "Ironclad [ContentPlaytest]" }})
-Card:new(Title, Republic_L, {name="Judicial Fleet [ContentPlaytest]", front="https://images.swarmada.wiki/images/judicial-fleet-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=31e253ff01e6", cost=3, aliases = { "Judicial Fleet [ContentPlaytest]", "Judicial [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Kalleran Pride [ContentPlaytest]", front="https://images.swarmada.wiki/images/kalleran-pride-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=3d8bfece4c09", cost=5, aliases = { "Kalleran Pride [ContentPlaytest]" }})
-Card:new(Title, EmpireRepublic_L, {name="Katana Fleet [ContentPlaytest]", front="https://images.swarmada.wiki/images/katana-fleet-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=efdb03fbe88c", cost=3, aliases = { "Katana Fleet [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Liberty Star [ContentPlaytest]", front="https://images.swarmada.wiki/images/liberty-star-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=9cfefcb6e974", cost=5, aliases = { "Liberty Star [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Lightmaker [ContentPlaytest]", front="https://images.swarmada.wiki/images/lightmaker-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=234b3f7f6cf6", cost=5, aliases = { "Lightmaker [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Peregrine [ContentPlaytest]", front="https://images.swarmada.wiki/images/peregrine-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=becf6afc0358", cost=3, aliases = { "Peregrine [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Reprisal [ContentPlaytest]", front="https://images.swarmada.wiki/images/scimitar-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=6&v=97838102d3db", cost=6, aliases = { "Reprisal [ContentPlaytest]", "Scimitar [ContentPlaytest]" }})
-Card:new(Title, Empire_L, {name="Seventh Fleet Logistics [ContentPlaytest]", front="https://images.swarmada.wiki/images/7th-fleet-logistics-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=16603412c43d", cost=4, aliases = { "Seventh Fleet Logistics [ContentPlaytest]", "7th Fleet Logistics [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Sharu's Luck [ContentPlaytest]", front="https://images.swarmada.wiki/images/sharus-luck-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=eee3af55e2ba", cost=3, aliases = { "Sharu's Luck [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Temperance [ContentPlaytest]", front="https://images.swarmada.wiki/images/temperance-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=6&v=1b3ce3226331", cost=6, aliases = { "Temperance [ContentPlaytest]" }})
-Card:new(Title, EmpireRepublic_L, {name="Thruster Retrofit [ContentPlaytest]", front="https://images.swarmada.wiki/images/reactor-power-reroute-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=da0dce75ad18", cost=4, aliases = { "Thruster Retrofit [ContentPlaytest]", "Reactor Power Reroute [ContentPlaytest]" }})
-Card:new(Title, Republic_L, {name="Valorum's Blade [ContentPlaytest]", front="https://images.swarmada.wiki/images/valorums-blade-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=03e13218714a", cost=3, aliases = { "Valorum's Blade [ContentPlaytest]" }})
-Card:new(Title, Rebel_L, {name="Virtue's Reward [ContentPlaytest]", front="https://images.swarmada.wiki/images/virtues-reward-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=6a7627b389ed", cost=4, aliases = { "Virtue's Reward [ContentPlaytest]" }})
+Card:new(Title, Empire_L, {name="Abrogator [ContentPlaytest]", front="https://images.swarmada.wiki/images/abrogator-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=7&v=6fe613d79d5a", cost=7, aliases = { "Abrogator [ContentPlaytest]", "Abrogator [Beta]" }})
+Card:new(Title, Empire_L, {name="Assailer [ContentPlaytest]", front="https://images.swarmada.wiki/images/assailer-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=dd310cbff09a", cost=5, aliases = { "Assailer [ContentPlaytest]", "Assailer [Beta]" }})
+Card:new(Title, Empire_L, {name="Cerastes [ContentPlaytest]", front="https://images.swarmada.wiki/images/cerastes-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=63380de26d2e", cost=4, aliases = { "Cerastes [ContentPlaytest]", "Cerastes [Beta]" }})
+Card:new(Title, Republic_L, {name="Claymore of Bonadan [ContentPlaytest]", front="https://images.swarmada.wiki/images/claymore-of-bonadan-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=31c0d4a59b03", cost=5, aliases = { "Claymore of Bonadan [ContentPlaytest]", "Claymore [ContentPlaytest]", "Claymore of Bonadan [Beta]", "Claymore [Beta]" }})
+Card:new(Title, Rebel_L, {name="Fleet Group Two [ContentPlaytest]", front="https://images.swarmada.wiki/images/fleet-group-two-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=c25d9ea45ce6", cost=3, aliases = { "Fleet Group Two [ContentPlaytest]", "Fleet Group Two [Beta]" }})
+Card:new(Title, Empire_L, {name="Hoplite [ContentPlaytest]", front="https://images.swarmada.wiki/images/hoplite-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=7e1a5ea29075", cost=4, aliases = { "Hoplite [ContentPlaytest]", "Hoplite [Beta]" }})
+Card:new(Title, Empire_L, {name="Ironclad [ContentPlaytest]", front="https://images.swarmada.wiki/images/ironclad-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=3829881a2912", cost=4, aliases = { "Ironclad [ContentPlaytest]", "Ironclad [Beta]" }})
+Card:new(Title, Republic_L, {name="Judicial Fleet [ContentPlaytest]", front="https://images.swarmada.wiki/images/judicial-fleet-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=31e253ff01e6", cost=3, aliases = { "Judicial Fleet [ContentPlaytest]", "Judicial [ContentPlaytest]", "Judicial Fleet [Beta]", "Judicial [Beta]" }})
+Card:new(Title, Rebel_L, {name="Kalleran Pride [ContentPlaytest]", front="https://images.swarmada.wiki/images/kalleran-pride-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=3d8bfece4c09", cost=5, aliases = { "Kalleran Pride [ContentPlaytest]", "Kalleran Pride [Beta]" }})
+Card:new(Title, EmpireRepublic_L, {name="Katana Fleet [ContentPlaytest]", front="https://images.swarmada.wiki/images/katana-fleet-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=efdb03fbe88c", cost=3, aliases = { "Katana Fleet [ContentPlaytest]", "Katana Fleet [Beta]" }})
+Card:new(Title, Rebel_L, {name="Liberty Star [ContentPlaytest]", front="https://images.swarmada.wiki/images/liberty-star-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=9cfefcb6e974", cost=5, aliases = { "Liberty Star [ContentPlaytest]", "Liberty Star [Beta]" }})
+Card:new(Title, Rebel_L, {name="Lightmaker [ContentPlaytest]", front="https://images.swarmada.wiki/images/lightmaker-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=5&v=234b3f7f6cf6", cost=5, aliases = { "Lightmaker [ContentPlaytest]", "Lightmaker [Beta]" }})
+Card:new(Title, Rebel_L, {name="Peregrine [ContentPlaytest]", front="https://images.swarmada.wiki/images/peregrine-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=becf6afc0358", cost=3, aliases = { "Peregrine [ContentPlaytest]", "Peregrine [Beta]" }})
+Card:new(Title, Empire_L, {name="Reprisal [ContentPlaytest]", front="https://images.swarmada.wiki/images/scimitar-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=6&v=97838102d3db", cost=6, aliases = { "Reprisal [ContentPlaytest]", "Scimitar [ContentPlaytest]", "Reprisal [Beta]", "Scimitar [Beta]" }})
+Card:new(Title, Empire_L, {name="Seventh Fleet Logistics [ContentPlaytest]", front="https://images.swarmada.wiki/images/7th-fleet-logistics-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=16603412c43d", cost=4, aliases = { "Seventh Fleet Logistics [ContentPlaytest]", "7th Fleet Logistics [ContentPlaytest]", "Seventh Fleet Logistics [Beta]", "7th Fleet Logistics [Beta]" }})
+Card:new(Title, Rebel_L, {name="Sharu's Luck [ContentPlaytest]", front="https://images.swarmada.wiki/images/sharus-luck-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=eee3af55e2ba", cost=3, aliases = { "Sharu's Luck [ContentPlaytest]", "Sharu's Luck [Beta]" }})
+Card:new(Title, Rebel_L, {name="Temperance [ContentPlaytest]", front="https://images.swarmada.wiki/images/temperance-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=6&v=1b3ce3226331", cost=6, aliases = { "Temperance [ContentPlaytest]", "Temperance [Beta]" }})
+Card:new(Title, EmpireRepublic_L, {name="Thruster Retrofit [ContentPlaytest]", front="https://images.swarmada.wiki/images/reactor-power-reroute-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=da0dce75ad18", cost=4, aliases = { "Thruster Retrofit [ContentPlaytest]", "Reactor Power Reroute [ContentPlaytest]", "Thruster Retrofit [Beta]", "Reactor Power Reroute [Beta]" }})
+Card:new(Title, Republic_L, {name="Valorum's Blade [ContentPlaytest]", front="https://images.swarmada.wiki/images/valorums-blade-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=3&v=03e13218714a", cost=3, aliases = { "Valorum's Blade [ContentPlaytest]", "Valorum's Blade [Beta]" }})
+Card:new(Title, Rebel_L, {name="Virtue's Reward [ContentPlaytest]", front="https://images.swarmada.wiki/images/virtues-reward-title-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=4&v=6a7627b389ed", cost=4, aliases = { "Virtue's Reward [ContentPlaytest]", "Virtue's Reward [Beta]" }})
 
 -- Turbolaser
-Card:new(Turbolaser, Republic_L, {name="Type QX-40 Ionized Batteries [ContentPlaytest]", front="https://images.swarmada.wiki/images/type-qx-40-ionized-batteries-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=2&v=cfb45f48f108", cost=2, aliases = { "Type QX-40 Ionized Batteries [ContentPlaytest]" }})
+Card:new(Turbolaser, Republic_L, {name="Type QX-40 Ionized Batteries [ContentPlaytest]", front="https://images.swarmada.wiki/images/type-qx-40-ionized-batteries-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=2&v=cfb45f48f108", cost=2, aliases = { "Type QX-40 Ionized Batteries [ContentPlaytest]", "Type QX-40 Ionized Batteries [Beta]" }})
 
 -- Veteran
-Card:new(Veteran, Empire_L, {name="Chief Engineer [ContentPlaytest]", front="https://images.swarmada.wiki/images/chief-engineer-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=b9d67cdd8c60", cost=0, aliases = { "Chief Engineer [ContentPlaytest]", "Seventh Fleet Engineer [ContentPlaytest]" }})
-Card:new(Veteran, Empire_L, {name="Gunnery Sergeant [ContentPlaytest]", front="https://images.swarmada.wiki/images/gunnery-sergeant-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=182d428adf6d", cost=0, aliases = { "Gunnery Sergeant [ContentPlaytest]", "Seventh Fleet Gunner [ContentPlaytest]" }})
-Card:new(Veteran, Empire_L, {name="Head Navigator [ContentPlaytest]", front="https://images.swarmada.wiki/images/head-navigator-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=d3b48a912387", cost=0, aliases = { "Head Navigator [ContentPlaytest]", "Seventh Fleet Navigator [ContentPlaytest]" }})
-Card:new(Veteran, Empire_L, {name="Petty Officer [ContentPlaytest]", front="https://images.swarmada.wiki/images/petty-officer-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=6eb4b0c15d01", cost=0, aliases = { "Petty Officer [ContentPlaytest]", "Petty Chief [ContentPlaytest]", "Seventh Fleet Sergeant [ContentPlaytest]" }})
-Card:new(Veteran, Empire_L, {name="Quartermaster [ContentPlaytest]", front="https://images.swarmada.wiki/images/quartermaster-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=a0dcd1620f38", cost=0, aliases = { "Quartermaster [ContentPlaytest]", "Seventh Fleet Chief [ContentPlaytest]" }})
+Card:new(Veteran, Empire_L, {name="Chief Engineer [ContentPlaytest]", front="https://images.swarmada.wiki/images/chief-engineer-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=b9d67cdd8c60", cost=0, aliases = { "Chief Engineer [ContentPlaytest]", "Seventh Fleet Engineer [ContentPlaytest]", "Chief Engineer [Beta]", "Seventh Fleet Engineer [Beta]" }})
+Card:new(Veteran, Empire_L, {name="Gunnery Sergeant [ContentPlaytest]", front="https://images.swarmada.wiki/images/gunnery-sergeant-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=182d428adf6d", cost=0, aliases = { "Gunnery Sergeant [ContentPlaytest]", "Seventh Fleet Gunner [ContentPlaytest]", "Gunnery Sergeant [Beta]", "Seventh Fleet Gunner [Beta]" }})
+Card:new(Veteran, Empire_L, {name="Head Navigator [ContentPlaytest]", front="https://images.swarmada.wiki/images/head-navigator-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=d3b48a912387", cost=0, aliases = { "Head Navigator [ContentPlaytest]", "Seventh Fleet Navigator [ContentPlaytest]", "Head Navigator [Beta]", "Seventh Fleet Navigator [Beta]" }})
+Card:new(Veteran, Empire_L, {name="Petty Officer [ContentPlaytest]", front="https://images.swarmada.wiki/images/petty-officer-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=6eb4b0c15d01", cost=0, aliases = { "Petty Officer [ContentPlaytest]", "Petty Chief [ContentPlaytest]", "Seventh Fleet Sergeant [ContentPlaytest]", "Petty Officer [Beta]", "Petty Chief [Beta]", "Seventh Fleet Sergeant [Beta]" }})
+Card:new(Veteran, Empire_L, {name="Quartermaster [ContentPlaytest]", front="https://images.swarmada.wiki/images/quartermaster-content-playtest.webp?sf-layout=ce-normal-v1&sf-kind=upgrade&sf-points=0&v=a0dcd1620f38", cost=0, aliases = { "Quartermaster [ContentPlaytest]", "Seventh Fleet Chief [ContentPlaytest]", "Quartermaster [Beta]", "Seventh Fleet Chief [Beta]" }})
 
 
 -- Squadrons
